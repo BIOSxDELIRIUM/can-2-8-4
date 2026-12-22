@@ -1,0 +1,9 @@
+IN THIS SHARD CLASSES 0  (arrays read 0, classes with a symbol of frequency 4: 0)
+AUT
+UNIFORM 0
+COLUMNS with a symbol of frequency 4:
+FREQUENCY TYPES 0, peak tied orders 0
+INFO V=4 M=17 K=7 patterns=17481 (0.14 s) lists=6495354 first=9430 nodes=242607,747837,158046,969,50,0 cliques=0 rarest0=0
+INFO cpu=0.73 s per unit mean=0.00068 sd=0.00075 max=0.008
+LABELLED 0
+SHARD 8/20 work=874 of 17481 solutions=0

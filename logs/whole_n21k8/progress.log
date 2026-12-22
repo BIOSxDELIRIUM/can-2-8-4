@@ -1,0 +1,10 @@
+progress units 3667/5373 solutions 0 cpu 73 s
+2026-12-22 17:43:51 SHARD 0/40 work=5373 of 214904 solutions=0 cpu=103.37 s
+progress units 3903/5373 solutions 0 cpu 72 s
+2026-12-22 17:45:27 SHARD 1/40 work=5373 of 214904 solutions=0 cpu=96.63 s
+progress units 3236/5373 solutions 0 cpu 73 s
+progress units 5227/5373 solutions 0 cpu 141 s
+2026-12-22 17:47:51 SHARD 2/40 work=5373 of 214904 solutions=0 cpu=143.64 s
+progress units 3555/5373 solutions 0 cpu 80 s
+2026-12-22 17:49:48 SHARD 3/40 work=5373 of 214904 solutions=0 cpu=116.65 s
+2026-12-22 17:49:48 runner 0..4 finished

@@ -1,0 +1,9 @@
+IN THIS SHARD CLASSES 0  (arrays read 0, classes with a symbol of frequency 4: 0)
+AUT
+UNIFORM 0
+COLUMNS with a symbol of frequency 4:
+FREQUENCY TYPES 0, peak tied orders 0
+INFO V=4 M=21 K=8 families=214904 (11.70 s) lists=150288309 tried=138972,9334056,144349570,65169002,97840,6,0,0
+INFO cpu=110.60 s per unit mean=0.01840 sd=0.18933 max=7.464
+LABELLED 0
+SHARD 23/40 work=5373 of 214904 solutions=0

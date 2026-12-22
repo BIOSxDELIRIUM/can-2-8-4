@@ -1,0 +1,39 @@
+# CA(22;2,9,4): a covering array of strength 2 with 22 rows, 9 columns and 4 symbols, i.e. CAN(2,9,4) <= 22.
+# Without any one of its columns it is a CA(22;2,8,4), so CAN(2,8,4) <= 22.
+# Found on 22.12.2026 by simulated annealing with a prescribed automorphism of order 9 that shifts the columns cyclically.
+# The rows are all cyclic shifts of 331020132 (9 rows), 030123221 (9 rows), 110110110 (3 rows) and 000000000 (1 row).
+# Check it again with:  python3 check_upper.py upper_22.txt
+331020132
+233102013
+323310201
+132331020
+013233102
+201323310
+020132331
+102013233
+310201323
+030123221
+103012322
+210301232
+221030123
+322103012
+232210301
+123221030
+012322103
+301232210
+110110110
+011011011
+101101101
+000000000
+# Output of check_upper.py for the rows above:
+# array 22 x 9 over 4 symbols: 36 column pairs, 576 pairs to cover, uncovered 0, least multiplicity 1
+#   column 0: 0x6 1x6 2x5 3x5
+#   column 1: 0x6 1x6 2x5 3x5
+#   column 2: 0x6 1x6 2x5 3x5
+#   column 3: 0x6 1x6 2x5 3x5
+#   column 4: 0x6 1x6 2x5 3x5
+#   column 5: 0x6 1x6 2x5 3x5
+#   column 6: 0x6 1x6 2x5 3x5
+#   column 7: 0x6 1x6 2x5 3x5
+#   column 8: 0x6 1x6 2x5 3x5
+# OK: CA(22;2,9,4)
