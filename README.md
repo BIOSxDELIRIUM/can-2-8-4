@@ -4,6 +4,16 @@ BIOS x Delirium Research Lab, 22 December 2026, version 1.
 
 There is no covering array CA(21; 2, 8, 4) (strength 2, 8 columns, 4 symbols, 21 rows). With the explicit CA(22; 2, 9, 4) in `data/upper_22.txt` this gives CAN(2,8,4) = CAN(2,9,4) = 22, and CAN(2,k,4) ≥ 22 for every k ≥ 8. The note `NOTE.md` (also `NOTE.pdf`) gives the definition, the statement, how the search works, why it is complete, what the second program checks and what has to be trusted.
 
+## Use it as a test plan
+
+A covering array is a list of test cases. Nine options with four values each have 262,144 combinations; the 22 rows found here meet every pair of values at least once, and for 8 or 9 such options no shorter list exists.
+
+    python3 src/pairwise.py browser=chrome,firefox,safari,edge system=mac,linux,windows theme=light,dark language=en,ru,de,ja
+
+prints the cases, one JSON object per line. [NIST's studies](https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software/combinatorial-methods-in-testing/interactions-involved-in-software-failures) found that most software failures are set off by one or two settings, fewer by three and more; so this is a strong first net, not a proof that nothing is broken.
+
+We use it ourselves. Our agents run behind a guard that must refuse commands that read secrets and let ordinary ones through. Eight features of a command (the program, the path, how the path is written, pipes, redirects, prefixes, what follows, the wrapper) with four values each make 65,536 commands. 22 ordinary and 22 forbidden ones now run as a test in 0.3 seconds. The guard passed all 44. Two naive guards put in its place, one that looks for words and one that knows only the plain path, failed 27 and 12 of them.
+
 ## Check it
 
 Requirements: bash, a C++17 compiler (clang++ or g++), Python 3.8+. No network, no other packages.
@@ -33,6 +43,7 @@ Each mode ends with `ALL CHECKS PASSED` and exit code 0. The summary of the full
 | `src/tests.sh` | published class counts for both programs; `quick` leaves out the two long tests |
 | `src/run.sh`, `src/collect.py` | resumable run by shards; completeness check, class count, double count |
 | `src/estimate.py` | cost estimate from random shards |
+| `src/pairwise.py` | the 22 rows as a test plan for up to 9 options with up to 4 values |
 | `src/check_upper.py` | checker for a strength-2 covering array, independent of the search programs |
 | `data/upper_22.txt` | the CA(22; 2, 9, 4) |
 | `logs/whole_n21k8/` | the full run of `whole.cpp`: `shard_S.txt` and `classes_S.txt` for S = 0..39, `progress.log` |

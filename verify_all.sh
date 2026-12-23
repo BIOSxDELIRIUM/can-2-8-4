@@ -31,6 +31,7 @@ step "2. upper bound: data/upper_22.txt is a CA(22;2,9,4)"
 out=$($PY -I "$SRC/check_upper.py" data/upper_22.txt) || fail "upper bound"
 echo "$out" | sed -n '1p;$p'
 [ "$(echo "$out" | tail -1)" = "OK: CA(22;2,9,4)" ] || fail "upper bound"
+$PY -I "$SRC/pairwise.py" selftest || fail "test plans made from the array"
 
 step "3. full run of whole.cpp, N=21 k=8 v=4 (all arrays, uniform or not): the 40 SHARD lines"
 L=logs/whole_n21k8
