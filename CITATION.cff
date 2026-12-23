@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use the covering array, proof or verification code, please cite this research artifact."
+title: "There is no covering array CA(21; 2, 8, 4): CAN(2,8,4) = CAN(2,9,4) = 22"
+type: software
+authors:
+  - name: "BIOS × Delirium Research Lab"
+version: "1"
+date-released: "2026-12-22"
+repository-code: "https://github.com/BIOSxDELIRIUM/can-2-8-4"
+keywords:
+  - covering arrays
+  - combinatorial design
+  - exhaustive search
+  - reproducible research
