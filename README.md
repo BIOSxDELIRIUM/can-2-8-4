@@ -12,8 +12,6 @@ A covering array is a list of test cases. Nine options with four values each hav
 
 prints the cases, one JSON object per line. [NIST's studies](https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software/combinatorial-methods-in-testing/interactions-involved-in-software-failures) found that most software failures are set off by one or two settings, fewer by three and more; so this is a strong first net, not a proof that nothing is broken.
 
-We use it ourselves. Our agents run behind a guard that must refuse commands that read secrets and let ordinary ones through. Eight features of a command (the program, the path, how the path is written, pipes, redirects, prefixes, what follows, the wrapper) with four values each make 65,536 commands. 22 ordinary and 22 forbidden ones now run as a test in 0.3 seconds. The guard passed all 44. Two naive guards put in its place, one that looks for words and one that knows only the plain path, failed 27 and 12 of them.
-
 ## Check it
 
 Requirements: bash, a C++17 compiler (clang++ or g++), Python 3.8+. No network, no other packages.
@@ -60,4 +58,4 @@ The programs, runs and texts were produced by AI agents (Anthropic Claude models
 
 ## Cite
 
-BIOS x Delirium Research Lab, *There is no covering array CA(21; 2, 8, 4): CAN(2,8,4) = CAN(2,9,4) = 22*, Zenodo, 2026, doi: (to be assigned).
+BIOS x Delirium Research Lab, *There is no covering array CA(21; 2, 8, 4): CAN(2,8,4) = CAN(2,9,4) = 22*, 2026, https://github.com/BIOSxDELIRIUM/can-2-8-4.
